@@ -1,0 +1,31 @@
+# Make language stats show only real code (ignore Flutter platform files)
+
+*.h linguist-detectable=false
+*.cc linguist-detectable=false
+*.cpp linguist-detectable=false
+*.c linguist-detectable=false
+*.hpp linguist-detectable=false
+*.cmake linguist-detectable=false
+CMakeLists.txt linguist-detectable=false
+*.swift linguist-detectable=false
+*.kt linguist-detectable=false
+*.kts linguist-detectable=false
+*.gradle linguist-detectable=false
+*.xml linguist-detectable=false
+*.plist linguist-detectable=false
+*.storyboard linguist-detectable=false
+*.xib linguist-detectable=false
+*.rb linguist-detectable=false
+Podfile linguist-detectable=false
+*.rc linguist-detectable=false
+*.manifest linguist-detectable=false
+*.entitlements linguist-detectable=false
+*.properties linguist-detectable=false
+*.xc* linguist-detectable=false
+
+# Stronger: treat entire platform folders as vendored
+linux/** linguist-vendored
+windows/** linguist-vendored
+macos/** linguist-vendored
+android/** linguist-vendored
+ios/** linguist-vendored
